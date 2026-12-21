@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Artist Hubs — B. Romant · Romantic Mr. B</title>
+<meta name="description" content="Official artist hubs for B. Romant and Romantic Mr. B.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Sans+KR:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#0A0908;color:#F2E9DB;font-family:'Noto Sans KR',system-ui,sans-serif;min-height:100svh;display:flex;align-items:center;justify-content:center;padding:32px 20px;}
+  main{width:min(760px,100%);}
+  h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(34px,6vw,56px);letter-spacing:.14em;text-transform:uppercase;margin:0 0 8px;}
+  p.lead{color:#9A9084;font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin:0 0 34px;}
+  a.hub{display:grid;grid-template-columns:1fr auto;align-items:end;gap:6px 20px;padding:30px 0;border-top:1px solid rgba(242,233,219,.16);text-decoration:none;color:#F2E9DB;transition:padding-left .25s,color .25s;}
+  a.hub:last-of-type{border-bottom:1px solid rgba(242,233,219,.16);}
+  a.hub:hover{padding-left:10px;color:#E8CBA0;}
+  .role{grid-column:1;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:#C9A06C;}
+  .name{grid-column:1;font-family:'Cormorant Garamond',serif;font-size:clamp(28px,4.5vw,44px);line-height:1;font-weight:500;}
+  .name.ko{font-family:'Noto Sans KR';font-weight:900;font-size:clamp(22px,3.6vw,34px);letter-spacing:-.01em;}
+  .ar{grid-column:2;grid-row:1 / span 2;align-self:center;font-size:22px;color:#C9A06C;}
+  footer{margin-top:34px;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:#6F675E;}
+</style>
+</head>
+<body>
+<main>
+  <h1>Artist Hubs</h1>
+  <p class="lead">Official home · 2026</p>
+  <a class="hub" href="b-romant/">
+    <span class="role">Main · Global Soul / R&amp;B</span>
+    <span class="name">B. Romant</span>
+    <span class="ar" aria-hidden="true">↗</span>
+  </a>
+  <a class="hub" href="romantic-mr-b/">
+    <span class="role">Sub · Korean K-Pop / R&amp;B</span>
+    <span class="name ko">Romantic Mr. B</span>
+    <span class="ar" aria-hidden="true">↗</span>
+  </a>
+  <footer>© 2026 · Official artist hubs</footer>
+</main>
+</body>
+</html>

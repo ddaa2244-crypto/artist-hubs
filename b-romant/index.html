@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>B. Romant — Official</title>
+<meta name="description" content="B. Romant — official home. Soul and R&amp;B for the late hours. New single “Delay The Flight” out December 26, 2026.">
+<meta name="theme-color" content="#0A0908">
+<meta property="og:title" content="B. Romant — Official">
+<meta property="og:description" content="Smooth, moody and modern — soul and R&amp;B built for late nights and slow dances.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ddaa2244-crypto.github.io/artist-hubs/b-romant/">
+<meta property="og:image" content="https://ddaa2244-crypto.github.io/artist-hubs/b-romant/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0A0908; --panel:#12100D; --panel-2:#17140F;
+  --ink:#F2E9DB; --soft:#CFC3B2; --muted:#9A9084; --dim:#6F675E;
+  --accent:#C9A06C; --accent-2:#E8CBA0;
+  --line:rgba(242,233,219,.14); --line-2:rgba(242,233,219,.3);
+  --serif:'Cormorant Garamond', 'Times New Roman', Times, serif;
+  --sans:'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.6; -webkit-font-smoothing:antialiased; overflow-x:hidden;}
+body::after{content:""; position:fixed; inset:0; z-index:90; pointer-events:none; opacity:.05; mix-blend-mode:screen;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E");}
+a{color:inherit}
+img{max-width:100%; display:block}
+.skip{position:absolute; left:-9999px}
+:focus-visible{outline:2px solid var(--accent-2); outline-offset:3px}
+
+.nav{position:fixed; top:0; left:0; right:0; z-index:60; display:flex; justify-content:space-between; align-items:center; gap:18px; padding:22px 6vw; background:linear-gradient(to bottom, rgba(10,9,8,.92), rgba(10,9,8,.55) 65%, rgba(10,9,8,0)); backdrop-filter:blur(4px);}
+.brand{font-family:var(--serif); font-weight:600; font-size:19px; letter-spacing:.28em; text-decoration:none; color:var(--ink); white-space:nowrap;}
+.nav nav{display:flex; gap:28px;}
+.nav nav a{font-size:11px; letter-spacing:.24em; text-transform:uppercase; text-decoration:none; color:var(--soft); transition:color .25s;}
+.nav nav a:hover{color:var(--accent-2)}
+
+.hero{position:relative; min-height:100svh; display:flex; align-items:flex-end; padding:150px 6vw 84px; overflow:hidden; border-bottom:1px solid var(--line);}
+.hero-media{position:absolute; inset:0; z-index:0;}
+.hero-media img{position:absolute; right:0; top:0; height:100%; width:min(60%, 880px); object-fit:cover; object-position:center 32%; opacity:.95; -webkit-mask-image:linear-gradient(to right, transparent 0%, #000 24%); mask-image:linear-gradient(to right, transparent 0%, #000 24%);}
+.hero-media::after{content:""; position:absolute; inset:0;
+  background:linear-gradient(to right, var(--bg) 0%, rgba(10,9,8,.96) 26%, rgba(10,9,8,.55) 52%, rgba(10,9,8,.12) 100%),
+             linear-gradient(to top, var(--bg) 0%, rgba(10,9,8,0) 26%),
+             linear-gradient(to bottom, rgba(10,9,8,.55) 0%, rgba(10,9,8,0) 22%);}
+.hero-copy{position:relative; z-index:1; max-width:820px;}
+.eyebrow{display:flex; align-items:center; gap:16px; margin:0; font-size:11px; letter-spacing:.34em; text-transform:uppercase; color:var(--accent);}
+.eyebrow::before{content:""; width:44px; height:1px; background:var(--accent);}
+.hero h1{font-family:var(--serif); font-weight:500; font-size:clamp(76px, 12.4vw, 188px); line-height:.82; letter-spacing:-.02em; text-transform:uppercase; margin:22px 0 30px; text-wrap:balance;}
+.hero h1 span{display:block; font-style:italic; font-weight:400; letter-spacing:-.01em;}
+.tagline{font-size:clamp(17px, 1.55vw, 21px); line-height:1.55; color:var(--soft); max-width:440px; margin:0; font-weight:400;}
+.hero-actions{display:flex; flex-wrap:wrap; align-items:center; gap:24px 30px; margin-top:38px;}
+.cta{display:inline-flex; align-items:center; gap:10px; background:var(--ink); color:var(--bg); font-size:12px; font-weight:700; letter-spacing:.18em; text-transform:uppercase; text-decoration:none; padding:17px 22px; transition:background .25s, color .25s;}
+.cta:hover{background:var(--accent-2); color:var(--bg);}
+.textlink{font-size:12px; letter-spacing:.2em; text-transform:uppercase; text-decoration:none; color:var(--ink); border-bottom:1px solid var(--accent); padding-bottom:5px; transition:color .25s, border-color .25s;}
+.textlink:hover{color:var(--accent-2); border-color:var(--accent-2);}
+.release-note{margin:28px 0 0; font-size:11px; letter-spacing:.28em; text-transform:uppercase; color:var(--muted);}
+.hero-side{position:absolute; right:6vw; bottom:84px; z-index:1; writing-mode:vertical-rl; font-size:10px; letter-spacing:.32em; text-transform:uppercase; color:rgba(242,233,219,.68);}
+
+.ticker{overflow:hidden; border-bottom:1px solid var(--line); background:#0F0D0B; padding:15px 0;}
+.ticker-track{display:flex; width:max-content; gap:52px; white-space:nowrap; animation:marquee 46s linear infinite;}
+.ticker-track span{display:inline-flex; align-items:center; gap:52px; font-size:11px; letter-spacing:.3em; text-transform:uppercase; color:var(--muted);}
+.ticker-track span::after{content:""; width:5px; height:5px; border-radius:50%; background:var(--accent); display:inline-block;}
+@keyframes marquee{from{transform:translateX(0)} to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion: reduce){.ticker-track{animation:none}}
+
+.section{padding:100px 6vw; border-bottom:1px solid var(--line);}
+.sec-head{display:grid; grid-template-columns:84px minmax(0,1fr); gap:20px; align-items:start; margin-bottom:52px;}
+.sec-head .num{font-family:var(--sans); font-size:12px; letter-spacing:.26em; color:var(--accent); padding-top:14px;}
+.sec-head h2{font-family:var(--serif); font-weight:500; font-size:clamp(42px, 5.2vw, 74px); line-height:.92; letter-spacing:-.01em; text-transform:uppercase; margin:0;}
+.sec-head p{margin:16px 0 0; color:var(--muted); font-size:14px; line-height:1.7; max-width:520px;}
+
+.grid-4{display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:30px 26px;}
+.card{display:flex; flex-direction:column; min-width:0;}
+.cover{position:relative; aspect-ratio:1/1; overflow:hidden; background:#161310; box-shadow:0 24px 60px rgba(0,0,0,.5);}
+.cover img{width:100%; height:100%; object-fit:cover; transition:transform .7s cubic-bezier(.2,.6,.2,1), filter .5s;}
+.card:hover .cover img{transform:scale(1.035);}
+.card-link{display:block; color:inherit; text-decoration:none;}
+.badge{position:absolute; left:0; bottom:0; background:var(--accent-2); color:var(--bg); font-size:10px; font-weight:700; letter-spacing:.18em; text-transform:uppercase; padding:9px 11px;}
+.card .meta{display:flex; justify-content:space-between; align-items:baseline; gap:10px; margin-top:17px; font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--muted);}
+.card h3{font-family:var(--serif); font-weight:500; font-size:clamp(26px, 2.1vw, 34px); line-height:1.02; letter-spacing:-.01em; margin:7px 0 15px; text-wrap:balance;}
+.card h3 a{text-decoration:none;}
+.card h3 a:hover{color:var(--accent-2);}
+.links{display:flex; flex-wrap:wrap; margin-top:auto;}
+.links a{display:inline-flex; align-items:center; gap:6px; min-height:42px; padding:10px 12px; margin:0 -1px -1px 0; font-size:10.5px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; text-decoration:none; color:var(--ink); border:1px solid var(--line); transition:background .25s, color .25s, border-color .25s;}
+.links a .ar{font-size:11px; opacity:.75}
+.links a.primary{background:var(--ink); color:var(--bg); border-color:var(--ink);}
+.links a.primary:hover{background:var(--accent-2); border-color:var(--accent-2);}
+.links a:not(.primary):hover{border-color:var(--accent); color:var(--accent-2);}
+
+.essentials{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:22px;}
+.track{display:grid; grid-template-columns:176px minmax(0,1fr); gap:22px; padding:16px; background:var(--panel); border:1px solid var(--line); transition:border-color .3s, transform .3s, background .3s;}
+.track:hover{border-color:var(--line-2); transform:translateY(-3px); background:var(--panel-2);}
+.track .cover{box-shadow:0 16px 36px rgba(0,0,0,.4);}
+.track-body{display:flex; flex-direction:column; min-width:0;}
+.track-body .meta{font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--muted);}
+.track-body h3{font-family:var(--serif); font-weight:500; font-size:clamp(28px, 2.6vw, 40px); line-height:1; margin:7px 0 8px; letter-spacing:-.01em;}
+.track-body h3 a{text-decoration:none;}
+.track-body h3 a:hover{color:var(--accent-2);}
+.track-body .desc{margin:0 0 16px; color:var(--muted); font-size:13px; line-height:1.6;}
+
+.mood{position:relative; display:block; overflow:hidden; border-bottom:1px solid var(--line); text-decoration:none; color:var(--ink);}
+.mood img{width:100%; height:min(54vw, 580px); object-fit:cover; object-position:center 48%; filter:saturate(.92) brightness(.78); transition:transform 1.4s cubic-bezier(.2,.6,.2,1), filter 1s;}
+.mood:hover img{transform:scale(1.025); filter:saturate(1) brightness(.9);}
+.mood::after{content:""; position:absolute; inset:0; background:linear-gradient(to top, rgba(10,9,8,.94) 0%, rgba(10,9,8,.05) 58%, rgba(10,9,8,.35) 100%);}
+.mood-copy{position:absolute; left:6vw; right:6vw; bottom:48px; z-index:1; display:flex; justify-content:space-between; align-items:flex-end; gap:18px 30px; flex-wrap:wrap;}
+.mood-copy .k{font-size:11px; letter-spacing:.3em; text-transform:uppercase; color:var(--accent-2);}
+.mood-copy h3{font-family:var(--serif); font-weight:500; font-size:clamp(36px, 5.4vw, 76px); line-height:.92; margin:10px 0 0; text-transform:uppercase; letter-spacing:-.01em;}
+.mood-copy .watch{font-size:11px; letter-spacing:.22em; text-transform:uppercase; border-bottom:1px solid var(--ink); padding-bottom:6px; white-space:nowrap;}
+
+.follow-grid{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); column-gap:64px; border-top:1px solid var(--line);}
+.social{display:grid; grid-template-columns:118px minmax(0,1fr) auto; align-items:center; gap:16px; padding:24px 0; border-bottom:1px solid var(--line); text-decoration:none; color:var(--ink); transition:padding-left .3s, color .3s;}
+.social .p{font-size:10.5px; letter-spacing:.24em; text-transform:uppercase; color:var(--muted);}
+.social .h{font-family:var(--serif); font-weight:500; font-size:clamp(23px, 2.2vw, 33px); line-height:1.05; overflow-wrap:anywhere;}
+.social .a{font-size:18px; color:var(--accent); transition:transform .3s;}
+.social:hover{padding-left:10px; color:var(--accent-2);}
+.social:hover .a{transform:translate(3px,-3px);}
+
+.contact-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:44px; align-items:end;}
+.contact-grid h2{font-family:var(--serif); font-weight:500; font-size:clamp(40px,5vw,72px); line-height:.94; text-transform:uppercase; margin:0;}
+.contact-grid p{color:var(--muted); font-size:14px; line-height:1.75; margin:18px 0 0; max-width:440px;}
+.email{display:inline-block; margin-top:22px; font-family:var(--serif); font-weight:500; font-size:clamp(28px,3.5vw,52px); line-height:1.08; color:var(--ink); text-decoration:none; border-bottom:1px solid var(--accent); overflow-wrap:anywhere;}
+.email:hover{color:var(--accent-2); border-color:var(--accent-2);}
+.contact-list{list-style:none; padding:0; margin:0; border-top:1px solid var(--line);}
+.contact-list li{display:flex; justify-content:space-between; gap:18px; padding:16px 0; border-bottom:1px solid var(--line); font-size:11px; letter-spacing:.2em; text-transform:uppercase; color:var(--muted);}
+.contact-list li span:last-child{color:var(--soft); text-align:right;}
+.contact-list a{color:var(--soft); text-decoration:none; border-bottom:1px solid var(--line-2); padding-bottom:2px;}
+.contact-list a:hover{color:var(--accent-2); border-color:var(--accent-2);}
+
+footer{display:flex; justify-content:space-between; align-items:center; gap:14px 26px; flex-wrap:wrap; padding:34px 6vw; font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--muted);}
+footer a{color:var(--soft); text-decoration:none; border-bottom:1px solid var(--line-2); padding-bottom:3px;}
+footer a:hover{color:var(--accent-2); border-color:var(--accent-2);}
+
+@media (max-width:1080px){
+  .grid-4{grid-template-columns:repeat(2, minmax(0,1fr));}
+  .essentials{grid-template-columns:1fr;}
+}
+@media (max-width:860px){
+  .nav{padding:18px 22px; background:rgba(10,9,8,.9);}
+  .nav nav{gap:16px;}
+  .nav nav a{font-size:10px; letter-spacing:.16em;}
+  .hero{padding:118px 22px 62px; min-height:92svh;}
+  .hero-media img{width:100%; opacity:.72; object-position:center 30%;}
+  .hero-media::after{background:linear-gradient(to bottom, rgba(10,9,8,.55) 0%, rgba(10,9,8,.28) 30%, rgba(10,9,8,.82) 64%, var(--bg) 100%);}
+  .hero-side{display:none;}
+  .hero h1{font-size:clamp(72px, 20vw, 132px);}
+  .section{padding:76px 22px;}
+  .sec-head{grid-template-columns:1fr; gap:8px; margin-bottom:36px;}
+  .sec-head .num{padding-top:0;}
+  .mood img{height:340px;}
+  .mood-copy{left:22px; right:22px; bottom:28px;}
+  .follow-grid{grid-template-columns:1fr; column-gap:0;}
+  .social{grid-template-columns:92px minmax(0,1fr) auto; gap:12px; padding:19px 0;}
+  .contact-grid{grid-template-columns:1fr; gap:32px;}
+  footer{padding:28px 22px;}
+}
+@media (max-width:560px){
+  .nav nav a:nth-child(2){display:none;}
+  .brand{font-size:16px; letter-spacing:.22em;}
+  .hero{padding:106px 20px 54px;}
+  .hero h1{font-size:clamp(64px, 21vw, 104px); margin:18px 0 22px;}
+  .hero-actions{gap:18px 22px; margin-top:30px;}
+  .cta{width:100%; justify-content:space-between;}
+  .grid-4{grid-template-columns:1fr; gap:44px;}
+  .card h3{font-size:34px;}
+  .track{grid-template-columns:118px minmax(0,1fr); gap:15px; padding:12px;}
+  .track-body h3{font-size:27px;}
+  .track-body .desc{font-size:12px; margin-bottom:10px;}
+  .links a{padding:9px 10px; font-size:10px;}
+  .track .links{display:grid; grid-template-columns:1fr 1fr;}
+  .track .links a{padding:8px 4px; font-size:8.5px; letter-spacing:.01em; justify-content:center; white-space:nowrap;}
+  .track .links a .ar{display:none;}
+  .section{padding:66px 20px;}
+  .mood img{height:300px;}
+  .mood-copy h3{font-size:36px;}
+  footer{padding:26px 20px;}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="brand" href="#top" aria-label="B. Romant home">B. ROMANT</a>
+  <nav aria-label="Primary">
+    <a href="#latest">Latest</a>
+    <a href="#essential">Essentials</a>
+    <a href="#follow">Follow</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="hero-media" aria-hidden="true">
+      <img src="assets/br-hero.jpg" width="720" height="720" alt="" fetchpriority="high">
+    </div>
+    <div class="hero-copy">
+      <p class="eyebrow">Official home · Soul / R&amp;B</p>
+      <h1 id="hero-title"><span>B.</span>Romant</h1>
+      <p class="tagline">Smooth, moody and modern —<br>built for late nights and slow dances.</p>
+      <div class="hero-actions">
+        <a class="cta" href="https://distrokid.com/hyperfollow/bromant/delay-the-flight" target="_blank" rel="noopener">Pre-save “Delay The Flight” <span aria-hidden="true">↗</span></a>
+        <a class="textlink" href="https://open.spotify.com/artist/7h8vnrOftAdJPu1GaB6SYl" target="_blank" rel="noopener">Listen on Spotify ↗</a>
+      </div>
+      <p class="release-note">New single · Out 12.26.2026</p>
+    </div>
+    <p class="hero-side">Mirage Hotel — official visual · 2026</p>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Delay The Flight — Out 12.26</span><span>EMPTY LINE — Out Now</span><span>Christmas Feels Like Home — Out Now</span><span>One Small Box — Out Now</span><span>Poco a Poco — Out Now</span><span>Mirage Hotel — Out Now</span><span>Seen — Out Now</span><span>Would’ve Been You — Out Now</span>
+      <span>Delay The Flight — Out 12.26</span><span>EMPTY LINE — Out Now</span><span>Christmas Feels Like Home — Out Now</span><span>One Small Box — Out Now</span><span>Poco a Poco — Out Now</span><span>Mirage Hotel — Out Now</span><span>Seen — Out Now</span><span>Would’ve Been You — Out Now</span>
+    </div>
+  </div>
+
+  <section class="section" id="latest" aria-labelledby="latest-title">
+    <header class="sec-head">
+      <span class="num">01</span>
+      <div>
+        <h2 id="latest-title">Latest Releases</h2>
+        <p>New singles from the late hours — tap any cover or link to listen on your platform.</p>
+      </div>
+    </header>
+    <div class="grid-4">
+    <article class="card">
+      <a class="card-link" href="https://distrokid.com/hyperfollow/bromant/delay-the-flight" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+        <div class="cover">
+          <img src="assets/delay-the-flight.jpg" width="640" height="640" loading="lazy" alt="Delay The Flight — official cover art">
+          <span class="badge">Out 12.26 · Pre-save</span>
+        </div>
+      </a>
+      <div class="meta"><span>2026.12</span><span>Out 12.26.2026</span></div>
+      <h3><a href="https://distrokid.com/hyperfollow/bromant/delay-the-flight" target="_blank" rel="noopener">Delay The Flight</a></h3>
+      <div class="links"><a class="primary" href="https://distrokid.com/hyperfollow/bromant/delay-the-flight" target="_blank" rel="noopener" aria-label="Delay The Flight on HyperFollow">Pre-save · HyperFollow <span class="ar" aria-hidden="true">↗</span></a></div>
+    </article>
+    <article class="card">
+      <a class="card-link" href="https://distrokid.com/hyperfollow/bromant/christmas-feels-like-home" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+        <div class="cover">
+          <img src="assets/christmas-feels-like-home.jpg" width="640" height="640" loading="lazy" alt="Christmas Feels Like Home — official cover art">
+          
+        </div>
+      </a>
+      <div class="meta"><span>2026.12</span><span>Single</span></div>
+      <h3><a href="https://distrokid.com/hyperfollow/bromant/christmas-feels-like-home" target="_blank" rel="noopener">Christmas Feels Like Home</a></h3>
+      <div class="links"><a class="primary" href="https://distrokid.com/hyperfollow/bromant/christmas-feels-like-home" target="_blank" rel="noopener" aria-label="Christmas Feels Like Home on HyperFollow">HyperFollow <span class="ar" aria-hidden="true">↗</span></a><a href="https://open.spotify.com/album/3XYg6VXukJk78UFglIJ9sR" target="_blank" rel="noopener" aria-label="Christmas Feels Like Home on Spotify">Spotify <span class="ar" aria-hidden="true">↗</span></a><a href="https://music.youtube.com/watch?v=LErRgnWfVgY" target="_blank" rel="noopener" aria-label="Christmas Feels Like Home on YouTube Music">YouTube Music <span class="ar" aria-hidden="true">↗</span></a><a href="https://youtu.be/LErRgnWfVgY" target="_blank" rel="noopener" aria-label="Christmas Feels Like Home on YouTube">YouTube <span class="ar" aria-hidden="true">↗</span></a></div>
+    </article>
+    <article class="card">
+      <a class="card-link" href="https://distrokid.com/hyperfollow/bromant/empty-line" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+        <div class="cover">
+          <img src="assets/empty-line.jpg" width="640" height="640" loading="lazy" alt="EMPTY LINE — official cover art">
+          
+        </div>
+      </a>
+      <div class="meta"><span>2026.12</span><span>Single</span></div>
+      <h3><a href="https://distrokid.com/hyperfollow/bromant/empty-line" target="_blank" rel="noopener">EMPTY LINE</a></h3>
+      <div class="links"><a class="primary" href="https://distrokid.com/hyperfollow/bromant/empty-line" target="_blank" rel="noopener" aria-label="EMPTY LINE on HyperFollow">HyperFollow <span class="ar" aria-hidden="true">↗</span></a><a href="https://open.spotify.com/album/5kbmaojiEpkE6x7nhcPCCW" target="_blank" rel="noopener" aria-label="EMPTY LINE on Spotify">Spotify <span class="ar" aria-hidden="true">↗</span></a><a href="https://music.youtube.com/watch?v=pWZlfU9OrZY" target="_blank" rel="noopener" aria-label="EMPTY LINE on YouTube Music">YouTube Music <span class="ar" aria-hidden="true">↗</span></a><a href="https://youtu.be/pWZlfU9OrZY" target="_blank" rel="noopener" aria-label="EMPTY LINE on YouTube">YouTube <span class="ar" aria-hidden="true">↗</span></a></div>
+    </article>
+    <article class="card">
+      <a class="card-link" href="https://distrokid.com/hyperfollow/bromant/one-small-box" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+        <div class="cover">
+          <img src="assets/one-small-box.jpg" width="640" height="640" loading="lazy" alt="One Small Box — official cover art">
+          
+        </div>
+      </a>
+      <div class="meta"><span>2026.12</span><span>Single</span></div>
+      <h3><a href="https://distrokid.com/hyperfollow/bromant/one-small-box" target="_blank" rel="noopener">One Small Box</a></h3>
+      <div class="links"><a class="primary" href="https://distrokid.com/hyperfollow/bromant/one-small-box" target="_blank" rel="noopener" aria-label="One Small Box on HyperFollow">HyperFollow <span class="ar" aria-hidden="true">↗</span></a><a href="https://open.spotify.com/album/7FTOh8cbG0ebA661aapMAk" target="_blank" rel="noopener" aria-label="One Small Box on Spotify">Spotify <span class="ar" aria-hidden="true">↗</span></a><a href="https://music.youtube.com/watch?v=Jw_hNzQeX9c" target="_blank" rel="noopener" aria-label="One Small Box on YouTube Music">YouTube Music <span class="ar" aria-hidden="true">↗</span></a><a href="https://youtu.be/Jw_hNzQeX9c" target="_blank" rel="noopener" aria-label="One Small Box on YouTube">YouTube <span class="ar" aria-hidden="true">↗</span></a></div>
+    </article>
+    </div>
+  </section>
+
+  <a class="mood" href="https://youtu.be/9XZqfBS2H-Q" target="_blank" rel="noopener" aria-label="Watch the Mirage Hotel visual on YouTube">
+    <img src="assets/mirage-visual.jpg" width="1280" height="720" loading="lazy" alt="Mirage Hotel — official visual">
+    <div class="mood-copy">
+      <div>
+        <div class="k">Official visual · Mirage Hotel · 2026</div>
+      </div>
+      <span class="watch">Watch on YouTube ↗</span>
+    </div>
+  </a>
+
+  <section class="section" id="essential" aria-labelledby="essential-title">
+    <header class="sec-head">
+      <span class="num">02</span>
+      <div>
+        <h2 id="essential-title">Essential Tracks</h2>
+        <p>The four to start with — the songs that define the B. Romant sound.</p>
+      </div>
+    </header>
+    <div class="essentials">
+    <article class="track">
+      <a class="cover-link" href="https://distrokid.com/hyperfollow/bromant/poco-a-poco" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+        <div class="cover"><img src="assets/poco-a-poco.jpg" width="640" height="640" loading="lazy" alt="Poco a Poco — official cover art"></div>
+      </a>
+      <div class="track-body">
+        <div class="meta">2026.11 · Single</div>
+        <h3><a href="https://distrokid.com/hyperfollow/bromant/poco-a-poco" target="_blank" rel="noopener">Poco a Poco</a></h3>
+        <p class="desc">The slow-burn favourite — warm sub bass and a chorus that lingers.</p>
+        <div class="links"><a class="primary" href="https://distrokid.com/hyperfollow/bromant/poco-a-poco" target="_blank" rel="noopener" aria-label="Poco a Poco on HyperFollow">HyperFollow <span class="ar" aria-hidden="true">↗</span></a><a href="https://open.spotify.com/album/3dDnNt9eRYLfhVe1gIG7SR" target="_blank" rel="noopener" aria-label="Poco a Poco on Spotify">Spotify <span class="ar" aria-hidden="true">↗</span></a><a href="https://music.youtube.com/watch?v=esVD1-GUmSI" target="_blank" rel="noopener" aria-label="Poco a Poco on YouTube Music">YouTube Music <span class="ar" aria-hidden="true">↗</span></a><a href="https://youtu.be/esVD1-GUmSI" target="_blank" rel="noopener" aria-label="Poco a Poco on YouTube">YouTube <span class="ar" aria-hidden="true">↗</span></a></div>
+      </div>
+    </article>
+    <article class="track">
+      <a class="cover-link" href="https://distrokid.com/hyperfollow/bromant/mirage-hotel" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+        <div class="cover"><img src="assets/mirage-hotel.jpg" width="640" height="640" loading="lazy" alt="Mirage Hotel — official cover art"></div>
+      </a>
+      <div class="track-body">
+        <div class="meta">2026.11 · Single</div>
+        <h3><a href="https://distrokid.com/hyperfollow/bromant/mirage-hotel" target="_blank" rel="noopener">Mirage Hotel</a></h3>
+        <p class="desc">A late-night walk past a neon sign. Nocturnal soul at its smoothest.</p>
+        <div class="links"><a class="primary" href="https://distrokid.com/hyperfollow/bromant/mirage-hotel" target="_blank" rel="noopener" aria-label="Mirage Hotel on HyperFollow">HyperFollow <span class="ar" aria-hidden="true">↗</span></a><a href="https://open.spotify.com/album/1fzi0XHpbjBv2Wa7PCWJPz" target="_blank" rel="noopener" aria-label="Mirage Hotel on Spotify">Spotify <span class="ar" aria-hidden="true">↗</span></a><a href="https://music.youtube.com/watch?v=9XZqfBS2H-Q" target="_blank" rel="noopener" aria-label="Mirage Hotel on YouTube Music">YouTube Music <span class="ar" aria-hidden="true">↗</span></a><a href="https://youtu.be/9XZqfBS2H-Q" target="_blank" rel="noopener" aria-label="Mirage Hotel on YouTube">YouTube <span class="ar" aria-hidden="true">↗</span></a></div>
+      </div>
+    </article>
+    <article class="track">
+      <a class="cover-link" href="https://distrokid.com/hyperfollow/bromant/seen" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+        <div class="cover"><img src="assets/seen.jpg" width="640" height="640" loading="lazy" alt="Seen — official cover art"></div>
+      </a>
+      <div class="track-body">
+        <div class="meta">2026.11 · Single</div>
+        <h3><a href="https://distrokid.com/hyperfollow/bromant/seen" target="_blank" rel="noopener">Seen</a></h3>
+        <p class="desc">The typing dots came and went. Tender, quiet and direct.</p>
+        <div class="links"><a class="primary" href="https://distrokid.com/hyperfollow/bromant/seen" target="_blank" rel="noopener" aria-label="Seen on HyperFollow">HyperFollow <span class="ar" aria-hidden="true">↗</span></a><a href="https://open.spotify.com/album/19Evbx9QU2AMELKwPwr2DK" target="_blank" rel="noopener" aria-label="Seen on Spotify">Spotify <span class="ar" aria-hidden="true">↗</span></a><a href="https://music.youtube.com/watch?v=p-hEcMEVw6k" target="_blank" rel="noopener" aria-label="Seen on YouTube Music">YouTube Music <span class="ar" aria-hidden="true">↗</span></a><a href="https://youtu.be/p-hEcMEVw6k" target="_blank" rel="noopener" aria-label="Seen on YouTube">YouTube <span class="ar" aria-hidden="true">↗</span></a></div>
+      </div>
+    </article>
+    <article class="track">
+      <a class="cover-link" href="https://distrokid.com/hyperfollow/bromant/wouldve-been-you" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+        <div class="cover"><img src="assets/wouldve-been-you.jpg" width="640" height="640" loading="lazy" alt="Would&#x27;ve Been You — official cover art"></div>
+      </a>
+      <div class="track-body">
+        <div class="meta">2026.11 · Single</div>
+        <h3><a href="https://distrokid.com/hyperfollow/bromant/wouldve-been-you" target="_blank" rel="noopener">Would&#x27;ve Been You</a></h3>
+        <p class="desc">A sepia-toned what-if, framed in an open window.</p>
+        <div class="links"><a class="primary" href="https://distrokid.com/hyperfollow/bromant/wouldve-been-you" target="_blank" rel="noopener" aria-label="Would&#x27;ve Been You on HyperFollow">HyperFollow <span class="ar" aria-hidden="true">↗</span></a><a href="https://open.spotify.com/album/4ktWVatdiqB0Ngjr9Vax80" target="_blank" rel="noopener" aria-label="Would&#x27;ve Been You on Spotify">Spotify <span class="ar" aria-hidden="true">↗</span></a><a href="https://music.youtube.com/watch?v=8olDnQ-y1_4" target="_blank" rel="noopener" aria-label="Would&#x27;ve Been You on YouTube Music">YouTube Music <span class="ar" aria-hidden="true">↗</span></a><a href="https://youtu.be/8olDnQ-y1_4" target="_blank" rel="noopener" aria-label="Would&#x27;ve Been You on YouTube">YouTube <span class="ar" aria-hidden="true">↗</span></a></div>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  <section class="section" id="follow" aria-labelledby="follow-title">
+    <header class="sec-head">
+      <span class="num">03</span>
+      <div>
+        <h2 id="follow-title">Follow</h2>
+        <p>Stay close — new releases, visuals and late-night notes.</p>
+      </div>
+    </header>
+    <div class="follow-grid">
+    <a class="social" href="https://www.youtube.com/@B.Romant" target="_blank" rel="noopener"><span class="p">YouTube</span><span class="h">@B.Romant</span><span class="a" aria-hidden="true">↗</span></a>
+    <a class="social" href="https://music.youtube.com/@B.Romant" target="_blank" rel="noopener"><span class="p">YouTube Music</span><span class="h">@B.Romant</span><span class="a" aria-hidden="true">↗</span></a>
+    <a class="social" href="https://open.spotify.com/artist/7h8vnrOftAdJPu1GaB6SYl" target="_blank" rel="noopener"><span class="p">Spotify</span><span class="h">B. Romant</span><span class="a" aria-hidden="true">↗</span></a>
+    <a class="social" href="https://www.instagram.com/b.romant.music/" target="_blank" rel="noopener"><span class="p">Instagram</span><span class="h">@b.romant.music</span><span class="a" aria-hidden="true">↗</span></a>
+    <a class="social" href="https://www.tiktok.com/@b.romant" target="_blank" rel="noopener"><span class="p">TikTok</span><span class="h">@b.romant</span><span class="a" aria-hidden="true">↗</span></a>
+    <a class="social" href="https://distrokid.com/hyperfollow/bromant/delay-the-flight" target="_blank" rel="noopener"><span class="p">Smart links</span><span class="h">HyperFollow</span><span class="a" aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contact-title">
+    <div class="contact-grid">
+      <div>
+        <h2 id="contact-title">Press &amp; Pitching</h2>
+        <p>For press, playlist, sync and pitching enquiries, reach out directly.</p>
+        <a class="email" href="mailto:ddaa2244@gmail.com">ddaa2244@gmail.com</a>
+      </div>
+      <ul class="contact-list">
+        <li><span>Artist</span><span>B. Romant</span></li>
+        <li><span>Genre</span><span>Soul · R&amp;B</span></li>
+        <li><span>Based</span><span>Independent</span></li>
+        <li><span>All releases</span><span><a href="https://distrokid.com/hyperfollow/bromant/delay-the-flight" target="_blank" rel="noopener">HyperFollow ↗</a></span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer>
+  <span>© 2026 B. Romant</span>
+  <span>Official home · <a href="../romantic-mr-b/">Romantic Mr. B ↗</a></span>
+</footer>
+</body>
+</html>

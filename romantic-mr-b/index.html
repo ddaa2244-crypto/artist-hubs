@@ -12,6 +12,7 @@
 <meta property="og:url" content="https://ddaa2244-crypto.github.io/artist-hubs/romantic-mr-b/">
 <meta property="og:image" content="https://ddaa2244-crypto.github.io/artist-hubs/romantic-mr-b/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ddaa2244-crypto.github.io/artist-hubs/romantic-mr-b/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -135,10 +136,72 @@ footer{display:flex; justify-content:space-between; align-items:center; gap:12px
 footer a{color:var(--ink); font-weight:700; text-decoration:none; border-bottom:1px solid var(--ink);}
 footer a:hover{color:var(--orange); border-color:var(--orange);}
 
+/* ---- Artist Story (About) ---- */
+.story-grid{display:grid; grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr); gap:52px; align-items:center;}
+.story-lead{font-size:clamp(22px,2.4vw,32px); font-weight:900; line-height:1.28; letter-spacing:-.02em; margin:0 0 20px; word-break:keep-all;}
+.story-copy p{font-size:15px; line-height:1.8; margin:0 0 16px; color:var(--soft); max-width:600px; word-break:keep-all;}
+.story-copy p.story-lead{color:var(--ink);}
+.story-copy a{color:var(--ink); font-weight:700; text-decoration:none; border-bottom:1.5px solid var(--orange);}
+.story-copy a:hover{color:var(--orange);}
+.story-mosaic{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; padding-bottom:18px;}
+.story-mosaic img{width:100%; height:auto; aspect-ratio:1/1; object-fit:cover; border:1.5px solid var(--ink); box-shadow:6px 6px 0 var(--ink);}
+.story-mosaic img:nth-child(even){transform:translateY(18px);}
+.story-caption{margin:26px 0 0; font-size:11px; font-weight:700; letter-spacing:.1em; color:var(--muted); text-transform:uppercase;}
+.story-facts{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); margin:44px 0 0; border-top:2px solid var(--ink);}
+.story-facts div{padding:15px 18px 15px 0; border-bottom:1px solid var(--line);}
+.story-facts dt{font-size:10.5px; font-weight:700; letter-spacing:.16em; color:var(--muted); text-transform:uppercase;}
+.story-facts dd{margin:5px 0 0; font-size:16px; font-weight:700; letter-spacing:-.01em; word-break:keep-all;}
+
+/* ---- Watch & Listen (Featured Visuals & Videos) ---- */
+.videos-note{margin:0 0 26px; color:var(--muted); font-size:13px; font-weight:500;}
+.dark .videos-note{color:#A8A297;}
+.video-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:36px 24px;}
+.video{display:flex; flex-direction:column; min-width:0;}
+.embed{position:relative; aspect-ratio:16/9; overflow:hidden; background:#000; border:1.5px solid rgba(243,240,231,.22);}
+.embed iframe{position:absolute; inset:0; width:100%; height:100%; border:0;}
+.video-meta{display:flex; justify-content:space-between; gap:10px; margin-top:13px; font-size:10.5px; font-weight:700; letter-spacing:.08em; color:#A8A297; text-transform:uppercase;}
+.video h3{font-family:var(--sans); font-weight:900; font-size:clamp(20px,1.9vw,27px); line-height:1.22; letter-spacing:-.02em; margin:5px 0 6px; word-break:keep-all; overflow-wrap:anywhere;}
+.video-note{margin:0 0 14px; font-size:12.5px; color:#A8A297; line-height:1.6; word-break:keep-all;}
+.videos-more{display:flex; flex-wrap:wrap; gap:10px 26px; margin-top:36px; padding-top:22px; border-top:1px solid rgba(243,240,231,.24);}
+.videos-more a{font-size:12px; font-weight:700; letter-spacing:.04em; color:var(--paper); text-decoration:none; border-bottom:1.5px solid var(--lime); padding-bottom:3px;}
+.videos-more a:hover{color:var(--lime);}
+
+/* ---- Press Kit ---- */
+.press-grid{display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr); gap:48px; align-items:start;}
+.press-block{padding:26px 0; border-top:1.5px solid var(--ink);}
+.press-block:first-child{border-top:0; padding-top:0;}
+.press-label{font-size:12px; font-weight:900; letter-spacing:.08em; text-transform:uppercase; margin:0 0 12px; color:var(--orange);}
+.press-bio{font-size:15px; font-weight:500; line-height:1.8; margin:0 0 12px; color:var(--ink); max-width:640px; word-break:keep-all;}
+.press-bio-en{font-size:13px; line-height:1.7; margin:0; color:var(--muted); max-width:620px; word-break:keep-all;}
+.press-disc{list-style:none; margin:0; padding:0; border-top:1px solid var(--line);}
+.press-disc li{display:grid; grid-template-columns:60px minmax(0,1fr) auto; gap:12px; align-items:baseline; padding:10px 0; border-bottom:1px solid var(--line);}
+.press-disc .d{font-family:var(--display); font-size:12px; letter-spacing:.05em; color:var(--muted);}
+.press-disc .t{font-size:14px; font-weight:700; word-break:keep-all;}
+.press-disc .t a{text-decoration:none;}
+.press-disc .t a:hover{color:var(--orange);}
+.press-disc .k{font-size:10.5px; font-weight:700; letter-spacing:.04em; color:var(--muted); white-space:nowrap;}
+.press-assets{display:flex; flex-wrap:wrap; gap:8px; margin-top:14px;}
+.press-assets a{display:inline-flex; align-items:baseline; gap:6px; padding:9px 12px; border:1.5px solid var(--ink); font-size:11px; font-weight:700; text-decoration:none; color:var(--ink); transition:background .2s,color .2s;}
+.press-assets a span{font-size:9.5px; color:var(--muted);}
+.press-assets a:hover{background:var(--ink); color:var(--paper);}
+.press-assets a:hover span{color:var(--lime);}
+.press-facts{list-style:none; padding:0; margin:0; border-top:1.5px solid var(--ink);}
+.press-facts li{display:flex; justify-content:space-between; gap:14px; padding:12px 0; border-bottom:1px solid var(--line); font-size:12px; font-weight:700;}
+.press-facts li span:first-child{color:var(--muted); white-space:nowrap;}
+.press-facts li span:last-child{text-align:right; word-break:keep-all;}
+.press-facts a{color:var(--ink); text-decoration:none; border-bottom:1px solid var(--ink);}
+.press-contact{margin-top:26px; padding-top:24px; border-top:1.5px solid var(--ink);}
+.press-email{display:inline-block; margin:0 0 18px; font-weight:900; font-size:clamp(22px,2.4vw,32px); letter-spacing:-.01em; color:var(--ink); text-decoration:none; border-bottom:1.5px solid var(--orange); overflow-wrap:anywhere;}
+.press-email:hover{color:var(--orange);}
+.press-channels{display:flex; flex-wrap:wrap; margin-top:22px;}
+.press-channels a{display:inline-flex; align-items:center; gap:5px; min-height:40px; padding:8px 11px; margin:0 -1.5px -1.5px 0; font-size:10.5px; font-weight:700; text-decoration:none; color:var(--ink); border:1.5px solid var(--ink); transition:background .2s,color .2s;}
+.press-channels a:hover{background:var(--ink); color:var(--paper);}
+
 @media (max-width:1080px){
   .grid-4{grid-template-columns:repeat(2, minmax(0,1fr));}
   .grid-3{grid-template-columns:repeat(2, minmax(0,1fr));}
   .disc-wrap{grid-template-columns:1fr; column-gap:0;}
+  .story-grid{gap:36px;}
 }
 @media (max-width:900px){
   .hero{padding:52px 22px 58px;}
@@ -171,7 +234,7 @@ footer a:hover{color:var(--orange); border-color:var(--orange);}
   footer{padding:24px 18px;}
 }
 @media (max-width:420px){
-  .nav nav a:nth-child(2){display:none;}
+  .nav nav a.opt{display:none;}
   .hero h1{font-size:clamp(52px, 17vw, 74px);}
   .hero h1 .ko{letter-spacing:.2em;}
   .btn{width:100%; justify-content:space-between;}
@@ -180,6 +243,24 @@ footer a:hover{color:var(--orange); border-color:var(--orange);}
   .links a{padding:7px 7px; font-size:9.5px; letter-spacing:0;}
   .dtitle{font-size:13px;}
   .dlinks a{font-size:10px;}
+}
+@media (max-width:900px){
+  .nav nav a.sub{display:none;}
+  .story-grid{grid-template-columns:1fr; gap:30px;}
+  .story-art{max-width:520px;}
+  .press-grid{grid-template-columns:1fr; gap:34px;}
+}
+@media (max-width:700px){
+  .video-grid{grid-template-columns:1fr; gap:30px;}
+  .story-facts{grid-template-columns:repeat(2,minmax(0,1fr)); margin-top:34px;}
+  .press-disc li{grid-template-columns:52px minmax(0,1fr);}
+  .press-disc .k{grid-column:2;}
+}
+@media (max-width:420px){
+  .story-facts{grid-template-columns:1fr;}
+  .story-lead{font-size:22px;}
+  .video h3{font-size:21px;}
+  .press-contact .btn{width:100%; justify-content:space-between;}
 }
 </style>
 <!-- Google Analytics 4 -->
@@ -190,16 +271,20 @@ footer a:hover{color:var(--orange); border-color:var(--orange);}
   gtag('js', new Date());
   gtag('config', 'G-ELRG7NJ0QV');
 </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MusicGroup", "name": "Romantic Mr. B", "alternateName": "로맨틱 미스터 비", "genre": ["K-POP", "R&B"], "url": "https://ddaa2244-crypto.github.io/artist-hubs/romantic-mr-b/", "image": "https://ddaa2244-crypto.github.io/artist-hubs/romantic-mr-b/assets/og.jpg", "sameAs": ["https://www.youtube.com/@RomanticMrB", "https://music.youtube.com/@romanticmrb", "https://open.spotify.com/artist/699bU1tF3HsJJtQwUPgoAf", "https://www.instagram.com/romanticmrb/", "https://www.tiktok.com/@romanticmrb"]}</script>
 </head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 <header class="nav">
   <a class="brand" href="#top" aria-label="Romantic Mr. B 홈"><img src="assets/emblem.jpg" width="34" height="34" alt=""> <span>ROMANTIC MR. B</span></a>
   <nav aria-label="주요 메뉴">
-    <a href="#latest">Music</a>
-    <a href="#signature">Signature</a>
-    <a href="#discography">Catalog</a>
-    <a href="#connect">Connect</a>
+    <a href="#story">Story</a>
+    <a href="#videos">Videos</a>
+    <a class="opt" href="#latest">Music</a>
+    <a class="sub" href="#signature">Signature</a>
+    <a class="sub" href="#discography">Catalog</a>
+    <a class="sub" href="#connect">Connect</a>
+    <a href="#press">Press</a>
   </nav>
 </header>
 <main id="main">
@@ -229,10 +314,89 @@ footer a:hover{color:var(--orange); border-color:var(--orange);}
     </div>
   </div>
 
+  <section class="section" id="story" aria-labelledby="story-title">
+    <div class="inner">
+      <header class="sec-top">
+        <div class="sec-title"><span class="no">01</span><h2 id="story-title">Artist Story</h2></div>
+        <span class="ko">ABOUT · 아티스트 소개</span>
+      </header>
+      <div class="story-grid">
+        <div class="story-copy">
+          <p class="story-lead">상황 공감형 K-POP &amp; 알앤비.<br>매일의 작은 순간들을 노래로 남깁니다.</p>
+          <p>Romantic Mr. B(로맨틱 미스터 비)는 누구나 한 번쯤 겪어 본 순간을 노래로 남깁니다. 답장을 기다리는 밤, 말끝을 흐리는 통화, 아직 옷장에 남아 있는 옷처럼 — 일상의 작은 장면을 한 줄 제목과 담담한 목소리로 붙잡습니다.</p>
+          <p>2026년 10월 13일 「일몰 10분 전」을 시작으로 지금까지 싱글 57곡의 카탈로그를 쌓았습니다. 「남은 옷(Leftover Hoodie)」·「소리 켜 둔 밤」·「혼나지 않는 밤」·「얼음땡」·「오늘도 괜찮다고 했다」·「장래 희망」이 많이 들어 주신 대표곡입니다.</p>
+          <p>새 싱글 <a href="https://distrokid.com/hyperfollow/romanticmrb/----3" data-ga-artist="Romantic Mr. B" data-ga-track="열이 내리지 않는 밤" data-ga-platform="hyperfollow" target="_blank" rel="noopener">「열이 내리지 않는 밤」</a>이 2026년 12월 26일 발매됩니다.</p>
+        </div>
+        <div class="story-art" aria-label="공식 앨범 커버">
+          <div class="story-mosaic">
+            <img src="assets/cover-3-19.jpg" width="800" height="800" loading="lazy" alt="오후 3시 19분 — official cover art">
+            <img src="assets/cover-yeol-i-naeriji-anneun-bam.jpg" width="800" height="800" loading="lazy" alt="열이 내리지 않는 밤 — official cover art">
+            <img src="assets/cover-jeokdanghi-hagetseumnida.jpg" width="800" height="800" loading="lazy" alt="적당히 하겠습니다 — official cover art">
+            <img src="assets/cover-leftover-hoodie.jpg" width="800" height="800" loading="lazy" alt="남은 옷(Leftover Hoodie) — official cover art">
+          </div>
+          <p class="story-caption">Official cover art · 2026 singles</p>
+        </div>
+      </div>
+      <dl class="story-facts">
+        <div><dt>아티스트</dt><dd>Romantic Mr. B · 로맨틱 미스터 비</dd></div>
+        <div><dt>장르</dt><dd>K-POP · 알앤비</dd></div>
+        <div><dt>데뷔</dt><dd>2026.10</dd></div>
+        <div><dt>카탈로그</dt><dd>싱글 57곡</dd></div>
+        <div><dt>최신 싱글</dt><dd>오후 3시 19분 · 2026.12.11</dd></div>
+        <div><dt>새 싱글</dt><dd>열이 내리지 않는 밤 · 2026.12.26</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section dark" id="videos" aria-labelledby="videos-title">
+    <div class="inner">
+      <header class="sec-top">
+        <div class="sec-title"><span class="no">02</span><h2 id="videos-title">Watch &amp; Listen</h2></div>
+        <span class="ko">공식 영상 · 바로 재생</span>
+      </header>
+      <p class="videos-note">공식 유튜브에 올라온 오피셜 오디오와 영상을 페이지 안에서 바로 재생해 보세요.</p>
+      <div class="video-grid">
+      <article class="video">
+        <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/Y-unSNrkJys?rel=0&amp;modestbranding=1" title="얼음땡 — Official Audio (YouTube)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+        <div class="video-meta"><span>Official Audio</span><span>2026.11.05</span></div>
+        <h3>얼음땡</h3>
+        <p class="video-note">공식 유튜브 채널 오피셜 오디오 — 「이번에는 내가 먼저」</p>
+        <div class="links"><a class="primary" href="https://youtu.be/Y-unSNrkJys" data-ga-artist="Romantic Mr. B" data-ga-track="얼음땡" data-ga-platform="youtube" target="_blank" rel="noopener" aria-label="얼음땡 on YouTube">YouTube에서 보기 <span class="ar" aria-hidden="true">↗</span></a><a href="https://music.youtube.com/watch?v=Y-unSNrkJys" data-ga-artist="Romantic Mr. B" data-ga-track="얼음땡" data-ga-platform="youtube_music" target="_blank" rel="noopener" aria-label="얼음땡 on YouTube Music">YouTube Music <span class="ar" aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="video">
+        <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/1kzNpg3QSNs?rel=0&amp;modestbranding=1" title="오후 3시 19분 — Official Audio (YouTube)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+        <div class="video-meta"><span>Official Audio</span><span>2026.12.11</span></div>
+        <h3>오후 3시 19분</h3>
+        <p class="video-note">최신 싱글 · 2026.12.11</p>
+        <div class="links"><a class="primary" href="https://youtu.be/1kzNpg3QSNs" data-ga-artist="Romantic Mr. B" data-ga-track="오후 3시 19분" data-ga-platform="youtube" target="_blank" rel="noopener" aria-label="오후 3시 19분 on YouTube">YouTube에서 보기 <span class="ar" aria-hidden="true">↗</span></a><a href="https://music.youtube.com/watch?v=1kzNpg3QSNs" data-ga-artist="Romantic Mr. B" data-ga-track="오후 3시 19분" data-ga-platform="youtube_music" target="_blank" rel="noopener" aria-label="오후 3시 19분 on YouTube Music">YouTube Music <span class="ar" aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="video">
+        <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/n709sUXvf94?rel=0&amp;modestbranding=1" title="남은 옷(Leftover Hoodie) — Official Audio (YouTube)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+        <div class="video-meta"><span>Official Audio</span><span>2026.11.02</span></div>
+        <h3>남은 옷(Leftover Hoodie)</h3>
+        <p class="video-note">많이 들어 주신 대표곡 · 2026.11.02</p>
+        <div class="links"><a class="primary" href="https://youtu.be/n709sUXvf94" data-ga-artist="Romantic Mr. B" data-ga-track="남은 옷(Leftover Hoodie)" data-ga-platform="youtube" target="_blank" rel="noopener" aria-label="남은 옷(Leftover Hoodie) on YouTube">YouTube에서 보기 <span class="ar" aria-hidden="true">↗</span></a><a href="https://music.youtube.com/watch?v=n709sUXvf94" data-ga-artist="Romantic Mr. B" data-ga-track="남은 옷(Leftover Hoodie)" data-ga-platform="youtube_music" target="_blank" rel="noopener" aria-label="남은 옷(Leftover Hoodie) on YouTube Music">YouTube Music <span class="ar" aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="video">
+        <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/Xnd_WxDetw8?rel=0&amp;modestbranding=1" title="소리 켜 둔 밤 — Official Audio (YouTube)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+        <div class="video-meta"><span>Official Audio</span><span>2026.10.25</span></div>
+        <h3>소리 켜 둔 밤</h3>
+        <p class="video-note">많이 들어 주신 대표곡 · 2026.10.25</p>
+        <div class="links"><a class="primary" href="https://youtu.be/Xnd_WxDetw8" data-ga-artist="Romantic Mr. B" data-ga-track="소리 켜 둔 밤" data-ga-platform="youtube" target="_blank" rel="noopener" aria-label="소리 켜 둔 밤 on YouTube">YouTube에서 보기 <span class="ar" aria-hidden="true">↗</span></a><a href="https://music.youtube.com/watch?v=Xnd_WxDetw8" data-ga-artist="Romantic Mr. B" data-ga-track="소리 켜 둔 밤" data-ga-platform="youtube_music" target="_blank" rel="noopener" aria-label="소리 켜 둔 밤 on YouTube Music">YouTube Music <span class="ar" aria-hidden="true">↗</span></a></div>
+      </article>
+      </div>
+      <div class="videos-more">
+        <a href="https://www.youtube.com/@RomanticMrB" data-ga-artist="Romantic Mr. B" data-ga-track="profile" data-ga-platform="youtube" target="_blank" rel="noopener">YouTube @RomanticMrB ↗</a>
+        <a href="https://music.youtube.com/@romanticmrb" data-ga-artist="Romantic Mr. B" data-ga-track="profile" data-ga-platform="youtube_music" target="_blank" rel="noopener">YouTube Music ↗</a>
+        <a href="https://open.spotify.com/artist/699bU1tF3HsJJtQwUPgoAf" data-ga-artist="Romantic Mr. B" data-ga-track="profile" data-ga-platform="spotify" target="_blank" rel="noopener">Spotify ↗</a>
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="latest" aria-labelledby="latest-title">
     <div class="inner">
       <header class="sec-top">
-        <div class="sec-title"><span class="no">01</span><h2 id="latest-title">Latest Releases</h2></div>
+        <div class="sec-title"><span class="no">03</span><h2 id="latest-title">Latest Releases</h2></div>
         <span class="ko">최신 발매 · 2026</span>
       </header>
       <div class="grid-4">
@@ -267,7 +431,7 @@ footer a:hover{color:var(--orange); border-color:var(--orange);}
   <section class="section dark" id="signature" aria-labelledby="signature-title">
     <div class="inner">
       <header class="sec-top">
-        <div class="sec-title"><span class="no">02</span><h2 id="signature-title">Signature Tracks</h2></div>
+        <div class="sec-title"><span class="no">04</span><h2 id="signature-title">Signature Tracks</h2></div>
         <span class="ko">많이 들어 주신 대표곡</span>
       </header>
       <div class="grid-3">
@@ -314,7 +478,7 @@ footer a:hover{color:var(--orange); border-color:var(--orange);}
   <section class="section" id="discography" aria-labelledby="discography-title">
     <div class="inner">
       <header class="sec-top">
-        <div class="sec-title"><span class="no">03</span><h2 id="discography-title">Full Catalog</h2></div>
+        <div class="sec-title"><span class="no">05</span><h2 id="discography-title">Full Catalog</h2></div>
         <span class="ko">발매 57곡 전체 · 최신순</span>
       </header>
       <p class="disc-note">2026년 10월 — 12월. 모든 곡을 한 곳에서 바로 듣기.</p>
@@ -387,7 +551,7 @@ footer a:hover{color:var(--orange); border-color:var(--orange);}
   <section class="section dark" id="connect" aria-labelledby="connect-title">
     <div class="inner">
       <header class="sec-top">
-        <div class="sec-title"><span class="no">04</span><h2 id="connect-title">Connect</h2></div>
+        <div class="sec-title"><span class="no">06</span><h2 id="connect-title">Connect</h2></div>
         <span class="ko">6채널 공식 링크</span>
       </header>
       <div class="channel-grid">
@@ -400,7 +564,71 @@ footer a:hover{color:var(--orange); border-color:var(--orange);}
       </div>
       <div class="contact-bar">
         <span class="lbl">비즈니스 · 피칭 · 콜라보 문의</span>
-        <a href="mailto:ddaa2244@gmail.com">ddaa2244@gmail.com</a>
+        <a href="mailto:ddaa2244@gmail.com" data-ga-artist="Romantic Mr. B" data-ga-track="press kit" data-ga-platform="email">ddaa2244@gmail.com</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="press" aria-labelledby="press-title">
+    <div class="inner">
+      <header class="sec-top">
+        <div class="sec-title"><span class="no">07</span><h2 id="press-title">Press Kit</h2></div>
+        <span class="ko">프레스 · 매체 · 큐레이터 공식 자료</span>
+      </header>
+      <div class="press-grid">
+        <div class="press-main">
+          <div class="press-block">
+            <h3 class="press-label">Official Intro — 공식 소개</h3>
+            <p class="press-bio">Romantic Mr. B(로맨틱 미스터 비)는 상황 공감형 K-POP · 알앤비 아티스트입니다. 2026년 10월 13일 「일몰 10분 전」으로 시작해 두 달여 만에 싱글 57곡의 카탈로그를 쌓았으며, 「남은 옷(Leftover Hoodie)」·「소리 켜 둔 밤」·「혼나지 않는 밤」·「얼음땡」·「오늘도 괜찮다고 했다」·「장래 희망」이 대표곡입니다. 새 싱글 「열이 내리지 않는 밤」이 2026년 12월 26일 발매됩니다.</p>
+            <p class="press-bio-en">Romantic Mr. B is a Korean K-pop &amp; R&amp;B artist who turns everyday moments into songs — a reply that never arrives, a call that trails off, the hoodie still hanging in the closet. He debuted in October 2026 and has released 57 singles to date. New single “열이 내리지 않는 밤” is out December 26, 2026.</p>
+          </div>
+          <div class="press-block">
+            <h3 class="press-label">Discography Highlights — 대표 발매</h3>
+            <ul class="press-disc">
+            <li><span class="d">12.26</span><span class="t"><a href="https://distrokid.com/hyperfollow/romanticmrb/----3"  data-ga-artist="Romantic Mr. B" data-ga-track="열이 내리지 않는 밤" data-ga-platform="hyperfollow" target="_blank" rel="noopener">열이 내리지 않는 밤</a></span><span class="k">Single · Pre-save</span></li>
+            <li><span class="d">12.11</span><span class="t"><a href="https://distrokid.com/hyperfollow/romanticmrb/-3-19"  data-ga-artist="Romantic Mr. B" data-ga-track="오후 3시 19분" data-ga-platform="hyperfollow" target="_blank" rel="noopener">오후 3시 19분</a></span><span class="k">Single</span></li>
+            <li><span class="d">12.08</span><span class="t"><a href="https://distrokid.com/hyperfollow/romanticmrb/--17"  data-ga-artist="Romantic Mr. B" data-ga-track="너의 밤에게" data-ga-platform="hyperfollow" target="_blank" rel="noopener">너의 밤에게</a></span><span class="k">Single</span></li>
+            <li><span class="d">11.21</span><span class="t"><a href="https://distrokid.com/hyperfollow/romanticmrb/hands-free"  data-ga-artist="Romantic Mr. B" data-ga-track="Hands Free" data-ga-platform="hyperfollow" target="_blank" rel="noopener">Hands Free</a></span><span class="k">Single</span></li>
+            <li><span class="d">11.02</span><span class="t"><a href="https://distrokid.com/hyperfollow/romanticmrb/-leftover-hoodie"  data-ga-artist="Romantic Mr. B" data-ga-track="남은 옷(Leftover Hoodie)" data-ga-platform="hyperfollow" target="_blank" rel="noopener">남은 옷(Leftover Hoodie)</a></span><span class="k">Single</span></li>
+            <li><span class="d">10.25</span><span class="t"><a href="https://distrokid.com/hyperfollow/romanticmrb/----2"  data-ga-artist="Romantic Mr. B" data-ga-track="소리 켜 둔 밤" data-ga-platform="hyperfollow" target="_blank" rel="noopener">소리 켜 둔 밤</a></span><span class="k">Single</span></li>
+            </ul>
+          </div>
+          <div class="press-block">
+            <h3 class="press-label">Official Artwork — 공식 이미지</h3>
+            <p class="press-bio-en">공식 앨범 커버와 로고 엠블럼은 아래에서 바로 내려받을 수 있으며, 출처 표기(© Romantic Mr. B)와 함께 사용하실 수 있습니다. 고해상도 원본은 이메일로 요청해 주세요.</p>
+            <div class="press-assets">
+            <a href="assets/emblem.jpg" download="Romantic-Mr-B-emblem.jpg" data-ga-artist="Romantic Mr. B" data-ga-track="press kit" data-ga-platform="asset">로고 엠블럼 <span>JPG ↗</span></a>
+            <a href="assets/cover-yeol-i-naeriji-anneun-bam.jpg" download="Romantic-Mr-B-cover-yeol-i-naeriji-anneun-bam.jpg" data-ga-artist="Romantic Mr. B" data-ga-track="press kit" data-ga-platform="asset">열이 내리지 않는 밤 커버 <span>JPG ↗</span></a>
+            <a href="assets/cover-3-19.jpg" download="Romantic-Mr-B-cover-3-19.jpg" data-ga-artist="Romantic Mr. B" data-ga-track="press kit" data-ga-platform="asset">오후 3시 19분 커버 <span>JPG ↗</span></a>
+            <a href="assets/cover-leftover-hoodie.jpg" download="Romantic-Mr-B-cover-leftover-hoodie.jpg" data-ga-artist="Romantic Mr. B" data-ga-track="press kit" data-ga-platform="asset">남은 옷 커버 <span>JPG ↗</span></a>
+            <a href="assets/cover-sori-kkeodun-bam.jpg" download="Romantic-Mr-B-cover-sori-kkeodun-bam.jpg" data-ga-artist="Romantic Mr. B" data-ga-track="press kit" data-ga-platform="asset">소리 켜 둔 밤 커버 <span>JPG ↗</span></a>
+            </div>
+          </div>
+        </div>
+        <aside class="press-side">
+          <ul class="press-facts">
+            <li><span>아티스트</span><span>Romantic Mr. B · 로맨틱 미스터 비</span></li>
+            <li><span>장르</span><span>K-POP · 알앤비</span></li>
+            <li><span>활동 시작</span><span>2026.10</span></li>
+            <li><span>카탈로그</span><span>싱글 57곡</span></li>
+            <li><span>최신 싱글</span><span>오후 3시 19분 · 2026.12.11</span></li>
+            <li><span>새 싱글</span><span>열이 내리지 않는 밤 · 2026.12.26</span></li>
+            <li><span>전체 발매</span><span><a href="https://distrokid.com/hyperfollow/romanticmrb/----3" data-ga-artist="Romantic Mr. B" data-ga-track="profile" data-ga-platform="hyperfollow" target="_blank" rel="noopener">HyperFollow ↗</a></span></li>
+          </ul>
+          <div class="press-contact">
+            <h3 class="press-label">비즈니스 · 프레스 · 큐레이터 문의</h3>
+            <a class="press-email" href="mailto:ddaa2244@gmail.com" data-ga-artist="Romantic Mr. B" data-ga-track="press kit" data-ga-platform="email">ddaa2244@gmail.com</a>
+            <a class="btn primary" href="mailto:ddaa2244@gmail.com?subject=%ED%94%84%EB%A0%88%EC%8A%A4%20%2F%20%EB%AF%B8%EB%94%94%EC%96%B4%20%EB%AC%B8%EC%9D%98%20%E2%80%94%20Romantic%20Mr.%20B&amp;body=%EC%95%88%EB%85%95%ED%95%98%EC%84%B8%EC%9A%94.%20Romantic%20Mr.%20B%20%ED%8C%80%EC%97%90%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4.%0A%0A" data-ga-artist="Romantic Mr. B" data-ga-track="press kit" data-ga-platform="email">원클릭 문의 이메일 보내기 <span aria-hidden="true">↗</span></a>
+          </div>
+          <nav class="press-channels" aria-label="공식 채널">
+        <a href="https://www.youtube.com/@RomanticMrB" data-ga-artist="Romantic Mr. B" data-ga-track="profile" data-ga-platform="youtube" target="_blank" rel="noopener">YouTube ↗</a>
+        <a href="https://music.youtube.com/@romanticmrb" data-ga-artist="Romantic Mr. B" data-ga-track="profile" data-ga-platform="youtube_music" target="_blank" rel="noopener">YouTube Music ↗</a>
+        <a href="https://open.spotify.com/artist/699bU1tF3HsJJtQwUPgoAf" data-ga-artist="Romantic Mr. B" data-ga-track="profile" data-ga-platform="spotify" target="_blank" rel="noopener">Spotify ↗</a>
+        <a href="https://www.instagram.com/romanticmrb/" data-ga-artist="Romantic Mr. B" data-ga-track="profile" data-ga-platform="instagram" target="_blank" rel="noopener">Instagram ↗</a>
+        <a href="https://www.tiktok.com/@romanticmrb" data-ga-artist="Romantic Mr. B" data-ga-track="profile" data-ga-platform="tiktok" target="_blank" rel="noopener">TikTok ↗</a>
+        <a href="https://distrokid.com/hyperfollow/romanticmrb/----3" data-ga-artist="Romantic Mr. B" data-ga-track="profile" data-ga-platform="hyperfollow" target="_blank" rel="noopener">HyperFollow ↗</a>
+          </nav>
+        </aside>
       </div>
     </div>
   </section>

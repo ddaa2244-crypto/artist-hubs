@@ -12,6 +12,7 @@
 <meta property="og:url" content="https://ddaa2244-crypto.github.io/artist-hubs/b-romant/">
 <meta property="og:image" content="https://ddaa2244-crypto.github.io/artist-hubs/b-romant/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ddaa2244-crypto.github.io/artist-hubs/b-romant/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -135,9 +136,62 @@ footer{display:flex; justify-content:space-between; align-items:center; gap:14px
 footer a{color:var(--soft); text-decoration:none; border-bottom:1px solid var(--line-2); padding-bottom:3px;}
 footer a:hover{color:var(--accent-2); border-color:var(--accent-2);}
 
+/* ---- About ---- */
+.about-grid{display:grid; grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr); gap:56px; align-items:start;}
+.about-portrait{position:relative; margin:0;}
+.about-portrait::after{content:""; position:absolute; left:14px; right:-14px; top:14px; bottom:-14px; border:1px solid rgba(201,160,108,.42); pointer-events:none;}
+.about-portrait img{position:relative; z-index:1; width:100%; height:auto; aspect-ratio:1/1; object-fit:cover; box-shadow:0 30px 70px rgba(0,0,0,.55);}
+.about-portrait figcaption{margin-top:26px; font-size:10.5px; letter-spacing:.24em; text-transform:uppercase; color:var(--muted);}
+.about-lead{font-family:var(--serif); font-weight:500; font-size:clamp(30px,3.1vw,46px); line-height:1.08; letter-spacing:-.01em; margin:0 0 26px; color:var(--ink); text-wrap:balance;}
+.about-copy p{color:var(--soft); font-size:15px; line-height:1.8; margin:0 0 18px; max-width:620px;}
+.about-copy p a{color:var(--accent-2); text-decoration:none; border-bottom:1px solid var(--accent);}
+.about-copy p a:hover{color:var(--ink);}
+.about-quote{margin:30px 0 34px; padding:0 0 0 22px; border-left:1px solid var(--accent); font-family:var(--serif); font-style:italic; font-size:clamp(21px,2vw,28px); line-height:1.3; color:var(--ink); max-width:560px;}
+.about-facts{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:34px; margin:0; border-top:1px solid var(--line);}
+.about-facts div{display:flex; justify-content:space-between; align-items:baseline; gap:14px; padding:13px 0; border-bottom:1px solid var(--line);}
+.about-facts dt{font-size:10.5px; letter-spacing:.22em; text-transform:uppercase; color:var(--muted);}
+.about-facts dd{margin:0; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--soft); text-align:right;}
+
+/* ---- Watch & Listen ---- */
+.watch-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:34px 26px;}
+.video{display:flex; flex-direction:column; min-width:0;}
+.embed{position:relative; aspect-ratio:16/9; overflow:hidden; background:#000; border:1px solid var(--line); box-shadow:0 24px 60px rgba(0,0,0,.5);}
+.embed iframe{position:absolute; inset:0; width:100%; height:100%; border:0;}
+.video-meta{display:flex; justify-content:space-between; gap:12px; margin-top:16px; font-size:10.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--muted);}
+.video h3{font-family:var(--serif); font-weight:500; font-size:clamp(26px,2.2vw,36px); line-height:1.02; letter-spacing:-.01em; margin:6px 0 8px;}
+.video-note{margin:0 0 14px; color:var(--muted); font-size:13px; line-height:1.6;}
+.watch-more{display:flex; flex-wrap:wrap; gap:16px 34px; margin-top:40px; padding-top:26px; border-top:1px solid var(--line);}
+
+/* ---- Press & Media Kit ---- */
+.kit-grid{display:grid; grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr); gap:56px; align-items:start;}
+.kit-block{padding:28px 0; border-top:1px solid var(--line);}
+.kit-block:first-child{border-top:0; padding-top:0;}
+.kit-label{margin:0 0 14px; font-size:11px; letter-spacing:.26em; text-transform:uppercase; color:var(--accent); font-weight:600;}
+.kit-bio{font-family:var(--serif); font-weight:500; font-size:clamp(22px,2vw,30px); line-height:1.32; color:var(--ink); margin:0; max-width:640px;}
+.kit-text{margin:12px 0 0; color:var(--muted); font-size:13px; line-height:1.7; max-width:560px;}
+.kit-disc{list-style:none; padding:0; margin:0; border-top:1px solid var(--line);}
+.kit-disc li{display:grid; grid-template-columns:92px minmax(0,1fr) auto; gap:14px; align-items:baseline; padding:11px 0; border-bottom:1px solid var(--line);}
+.kit-disc .d{font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color:var(--muted);}
+.kit-disc .t{font-family:var(--serif); font-size:21px; line-height:1.15; font-weight:500;}
+.kit-disc .t a{text-decoration:none;}
+.kit-disc .t a:hover{color:var(--accent-2);}
+.kit-disc .k{font-size:10px; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); white-space:nowrap;}
+.kit-assets{display:flex; flex-wrap:wrap; gap:10px; margin-top:16px;}
+.kit-assets a{display:inline-flex; align-items:baseline; gap:8px; padding:11px 14px; border:1px solid var(--line); font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; text-decoration:none; color:var(--ink); transition:border-color .25s,color .25s;}
+.kit-assets a span{color:var(--muted); font-size:9.5px;}
+.kit-assets a:hover{border-color:var(--accent); color:var(--accent-2);}
+.kit-contact{margin-top:28px; padding-top:26px; border-top:1px solid var(--line);}
+.kit-contact .email{display:block; margin-top:0;}
+.kit-cta{margin-top:24px;}
+.kit-channels{display:flex; flex-wrap:wrap; margin-top:22px; border-top:1px solid var(--line);}
+.kit-channels a{display:inline-flex; align-items:center; gap:7px; min-height:42px; padding:10px 13px; margin:0 -1px -1px 0; font-size:10px; letter-spacing:.14em; text-transform:uppercase; text-decoration:none; color:var(--soft); border:1px solid var(--line); transition:color .25s,border-color .25s;}
+.kit-channels a:hover{color:var(--accent-2); border-color:var(--accent);}
+
 @media (max-width:1080px){
   .grid-4{grid-template-columns:repeat(2, minmax(0,1fr));}
   .essentials{grid-template-columns:1fr;}
+  .about-grid{gap:40px;}
+  .kit-grid{gap:40px;}
 }
 @media (max-width:860px){
   .nav{padding:18px 22px; background:rgba(10,9,8,.9);}
@@ -158,8 +212,19 @@ footer a:hover{color:var(--accent-2); border-color:var(--accent-2);}
   .contact-grid{grid-template-columns:1fr; gap:32px;}
   footer{padding:28px 22px;}
 }
+@media (max-width:860px){
+  .nav nav a.sub{display:none;}
+  .about-grid{grid-template-columns:1fr; gap:30px;}
+  .about-portrait{max-width:420px;}
+  .watch-grid{grid-template-columns:1fr; gap:30px;}
+  .kit-grid{grid-template-columns:1fr; gap:36px;}
+  .kit-disc li{grid-template-columns:84px minmax(0,1fr);}
+  .kit-disc .k{grid-column:2;}
+}
 @media (max-width:560px){
-  .nav nav a:nth-child(2){display:none;}
+  .nav nav a.sub{display:none;}
+  .nav nav{gap:12px;}
+  .nav nav a{font-size:9.5px; letter-spacing:.12em;}
   .brand{font-size:16px; letter-spacing:.22em;}
   .hero{padding:106px 20px 54px;}
   .hero h1{font-size:clamp(64px, 21vw, 104px); margin:18px 0 22px;}
@@ -178,6 +243,16 @@ footer a:hover{color:var(--accent-2); border-color:var(--accent-2);}
   .mood img{height:300px;}
   .mood-copy h3{font-size:36px;}
   footer{padding:26px 20px;}
+  .about-facts{grid-template-columns:1fr;}
+  .about-portrait::after{display:none;}
+  .about-portrait{max-width:100%;}
+  .about-lead{font-size:30px;}
+  .video h3{font-size:28px;}
+  .kit-disc .t{font-size:19px;}
+  .kit-cta{width:100%; justify-content:space-between;}
+}
+@media (max-width:420px){
+  .nav nav a.opt{display:none;}
 }
 </style>
 <!-- Google Analytics 4 -->
@@ -188,16 +263,19 @@ footer a:hover{color:var(--accent-2); border-color:var(--accent-2);}
   gtag('js', new Date());
   gtag('config', 'G-ELRG7NJ0QV');
 </script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MusicGroup", "name": "B. Romant", "genre": ["Soul", "R&B"], "url": "https://ddaa2244-crypto.github.io/artist-hubs/b-romant/", "image": "https://ddaa2244-crypto.github.io/artist-hubs/b-romant/assets/og.jpg", "sameAs": ["https://www.youtube.com/@B.Romant", "https://music.youtube.com/@B.Romant", "https://open.spotify.com/artist/7h8vnrOftAdJPu1GaB6SYl", "https://www.instagram.com/b.romant.music/", "https://www.tiktok.com/@b.romant"]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav">
   <a class="brand" href="#top" aria-label="B. Romant home">B. ROMANT</a>
   <nav aria-label="Primary">
-    <a href="#latest">Latest</a>
-    <a href="#essential">Essentials</a>
-    <a href="#follow">Follow</a>
-    <a href="#contact">Contact</a>
+    <a href="#about">About</a>
+    <a href="#watch">Watch</a>
+    <a class="opt" href="#latest">Music</a>
+    <a class="sub" href="#essential">Essentials</a>
+    <a class="sub" href="#follow">Follow</a>
+    <a href="#contact">Press</a>
   </nav>
 </header>
 <main id="main">
@@ -225,9 +303,84 @@ footer a:hover{color:var(--accent-2); border-color:var(--accent-2);}
     </div>
   </div>
 
-  <section class="section" id="latest" aria-labelledby="latest-title">
+  <section class="section" id="about" aria-labelledby="about-title">
     <header class="sec-head">
       <span class="num">01</span>
+      <div>
+        <h2 id="about-title">About</h2>
+        <p>Artist bio &amp; story — the late-night world of B. Romant.</p>
+      </div>
+    </header>
+    <div class="about-grid">
+      <figure class="about-portrait">
+        <img src="assets/br-hero.jpg" width="720" height="720" loading="lazy" alt="B. Romant — official portrait, Mirage Hotel, 2026">
+        <figcaption>B. Romant — official portrait · Mirage Hotel, 2026</figcaption>
+      </figure>
+      <div class="about-copy">
+        <p class="about-lead">An independent soul &amp; R&amp;B artist — seven singles, one late-night world.</p>
+        <p>Unhurried and close-miked, B. Romant’s records pair warm sub-bass with a slow-burn pulse — quiet-storm guitars, late-night keys and a voice that stays just above a whisper. Every single arrives with its own cover art and visual, building one continuous nocturnal world: motel hallways, a phone left face-down, a window with the light still on.</p>
+        <p>He arrived in November 2026 with “Would’ve Been You”, and followed it with “Seen”, “Mirage Hotel”, “Poco a Poco”, “One Small Box”, “EMPTY LINE” and “Christmas Feels Like Home” — seven singles in four weeks. The next single, <a href="https://distrokid.com/hyperfollow/bromant/delay-the-flight" data-ga-artist="B. Romant" data-ga-track="Delay The Flight" data-ga-platform="hyperfollow" target="_blank" rel="noopener">“Delay The Flight”</a>, is out December 26, 2026.</p>
+        <blockquote class="about-quote">“Smooth, moody and modern — built for late nights and slow dances.”</blockquote>
+        <dl class="about-facts">
+          <div><dt>Artist</dt><dd>B. Romant</dd></div>
+          <div><dt>Genre</dt><dd>Soul · R&amp;B</dd></div>
+          <div><dt>Active since</dt><dd>2026</dd></div>
+          <div><dt>Releases</dt><dd>8 singles</dd></div>
+          <div><dt>Based</dt><dd>Independent · Global</dd></div>
+          <div><dt>Next release</dt><dd>Delay The Flight · 12.26.2026</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="watch" aria-labelledby="watch-title">
+    <header class="sec-head">
+      <span class="num">02</span>
+      <div>
+        <h2 id="watch-title">Watch &amp; Listen</h2>
+        <p>Featured visuals &amp; videos — official lyric videos and audio, playable right here on the page.</p>
+      </div>
+    </header>
+    <div class="watch-grid">
+      <article class="video">
+        <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/esVD1-GUmSI?rel=0&amp;modestbranding=1" title="Poco a Poco — Official Lyric Video (YouTube)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+        <div class="video-meta"><span>Official Lyric Video</span><span>2026.11</span></div>
+        <h3>Poco a Poco</h3>
+        <p class="video-note">The slow-burn favourite — warm sub bass and a chorus that lingers.</p>
+        <div class="links"><a href="https://youtu.be/esVD1-GUmSI" data-ga-artist="B. Romant" data-ga-track="Poco a Poco" data-ga-platform="youtube" target="_blank" rel="noopener" aria-label="Poco a Poco on YouTube">Watch on YouTube <span class="ar" aria-hidden="true">↗</span></a><a href="https://music.youtube.com/watch?v=esVD1-GUmSI" data-ga-artist="B. Romant" data-ga-track="Poco a Poco" data-ga-platform="youtube_music" target="_blank" rel="noopener" aria-label="Poco a Poco on YouTube Music">YouTube Music <span class="ar" aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="video">
+        <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/LErRgnWfVgY?rel=0&amp;modestbranding=1" title="Christmas Feels Like Home — Official Audio (YouTube)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+        <div class="video-meta"><span>Official Audio</span><span>2026.12</span></div>
+        <h3>Christmas Feels Like Home</h3>
+        <p class="video-note">Holiday single · Out December 18, 2026</p>
+        <div class="links"><a href="https://youtu.be/LErRgnWfVgY" data-ga-artist="B. Romant" data-ga-track="Christmas Feels Like Home" data-ga-platform="youtube" target="_blank" rel="noopener" aria-label="Christmas Feels Like Home on YouTube">Watch on YouTube <span class="ar" aria-hidden="true">↗</span></a><a href="https://music.youtube.com/watch?v=LErRgnWfVgY" data-ga-artist="B. Romant" data-ga-track="Christmas Feels Like Home" data-ga-platform="youtube_music" target="_blank" rel="noopener" aria-label="Christmas Feels Like Home on YouTube Music">YouTube Music <span class="ar" aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="video">
+        <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/pWZlfU9OrZY?rel=0&amp;modestbranding=1" title="EMPTY LINE — Official Audio (YouTube)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+        <div class="video-meta"><span>Official Audio</span><span>2026.12</span></div>
+        <h3>EMPTY LINE</h3>
+        <p class="video-note">Single · Out December 11, 2026</p>
+        <div class="links"><a href="https://youtu.be/pWZlfU9OrZY" data-ga-artist="B. Romant" data-ga-track="EMPTY LINE" data-ga-platform="youtube" target="_blank" rel="noopener" aria-label="EMPTY LINE on YouTube">Watch on YouTube <span class="ar" aria-hidden="true">↗</span></a><a href="https://music.youtube.com/watch?v=pWZlfU9OrZY" data-ga-artist="B. Romant" data-ga-track="EMPTY LINE" data-ga-platform="youtube_music" target="_blank" rel="noopener" aria-label="EMPTY LINE on YouTube Music">YouTube Music <span class="ar" aria-hidden="true">↗</span></a></div>
+      </article>
+      <article class="video">
+        <div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/Jw_hNzQeX9c?rel=0&amp;modestbranding=1" title="One Small Box — Official Audio (YouTube)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+        <div class="video-meta"><span>Official Audio</span><span>2026.12</span></div>
+        <h3>One Small Box</h3>
+        <p class="video-note">Single · Out December 4, 2026</p>
+        <div class="links"><a href="https://youtu.be/Jw_hNzQeX9c" data-ga-artist="B. Romant" data-ga-track="One Small Box" data-ga-platform="youtube" target="_blank" rel="noopener" aria-label="One Small Box on YouTube">Watch on YouTube <span class="ar" aria-hidden="true">↗</span></a><a href="https://music.youtube.com/watch?v=Jw_hNzQeX9c" data-ga-artist="B. Romant" data-ga-track="One Small Box" data-ga-platform="youtube_music" target="_blank" rel="noopener" aria-label="One Small Box on YouTube Music">YouTube Music <span class="ar" aria-hidden="true">↗</span></a></div>
+      </article>
+    </div>
+    <div class="watch-more">
+      <a class="textlink" href="https://www.youtube.com/@B.Romant" data-ga-artist="B. Romant" data-ga-track="profile" data-ga-platform="youtube" target="_blank" rel="noopener">Subscribe on YouTube ↗</a>
+      <a class="textlink" href="https://music.youtube.com/@B.Romant" data-ga-artist="B. Romant" data-ga-track="profile" data-ga-platform="youtube_music" target="_blank" rel="noopener">YouTube Music ↗</a>
+      <a class="textlink" href="https://open.spotify.com/artist/7h8vnrOftAdJPu1GaB6SYl" data-ga-artist="B. Romant" data-ga-track="profile" data-ga-platform="spotify" target="_blank" rel="noopener">Spotify ↗</a>
+    </div>
+  </section>
+
+  <section class="section" id="latest" aria-labelledby="latest-title">
+    <header class="sec-head">
+      <span class="num">03</span>
       <div>
         <h2 id="latest-title">Latest Releases</h2>
         <p>New singles from the late hours — tap any cover or link to listen on your platform.</p>
@@ -293,7 +446,7 @@ footer a:hover{color:var(--accent-2); border-color:var(--accent-2);}
 
   <section class="section" id="essential" aria-labelledby="essential-title">
     <header class="sec-head">
-      <span class="num">02</span>
+      <span class="num">04</span>
       <div>
         <h2 id="essential-title">Essential Tracks</h2>
         <p>The four to start with — the songs that define the B. Romant sound.</p>
@@ -349,7 +502,7 @@ footer a:hover{color:var(--accent-2); border-color:var(--accent-2);}
 
   <section class="section" id="follow" aria-labelledby="follow-title">
     <header class="sec-head">
-      <span class="num">03</span>
+      <span class="num">05</span>
       <div>
         <h2 id="follow-title">Follow</h2>
         <p>Stay close — new releases, visuals and late-night notes.</p>
@@ -366,18 +519,66 @@ footer a:hover{color:var(--accent-2); border-color:var(--accent-2);}
   </section>
 
   <section class="section" id="contact" aria-labelledby="contact-title">
-    <div class="contact-grid">
+    <header class="sec-head">
+      <span class="num">06</span>
       <div>
-        <h2 id="contact-title">Press &amp; Pitching</h2>
-        <p>For press, playlist, sync and pitching enquiries, reach out directly.</p>
-        <a class="email" href="mailto:ddaa2244@gmail.com">ddaa2244@gmail.com</a>
+        <h2 id="contact-title">Press &amp; Media Kit</h2>
+        <p>Everything a curator, magazine, radio or playlist editor needs — official bio, highlights, artwork and a direct line.</p>
       </div>
-      <ul class="contact-list">
-        <li><span>Artist</span><span>B. Romant</span></li>
-        <li><span>Genre</span><span>Soul · R&amp;B</span></li>
-        <li><span>Based</span><span>Independent</span></li>
-        <li><span>All releases</span><span><a href="https://distrokid.com/hyperfollow/bromant/delay-the-flight" data-ga-artist="B. Romant" data-ga-track="profile" data-ga-platform="hyperfollow" target="_blank" rel="noopener">HyperFollow ↗</a></span></li>
-      </ul>
+    </header>
+    <div class="kit-grid">
+      <div class="kit-main">
+        <div class="kit-block">
+          <h3 class="kit-label">Official bio — short</h3>
+          <p class="kit-bio">B. Romant is an independent soul &amp; R&amp;B artist writing for the hours after midnight — warm sub-bass, close-miked vocals and a slow-burn pulse. Since November 2026 he has released seven singles, each with its own cover art and visual. New single “Delay The Flight” is out December 26, 2026.</p>
+        </div>
+        <div class="kit-block">
+          <h3 class="kit-label">Discography highlights</h3>
+          <ul class="kit-disc">
+            <li><span class="d">2026.12.26</span><span class="t"><a href="https://distrokid.com/hyperfollow/bromant/delay-the-flight" data-ga-artist="B. Romant" data-ga-track="Delay The Flight" data-ga-platform="hyperfollow" target="_blank" rel="noopener">Delay The Flight</a></span><span class="k">Single · Upcoming</span></li>
+            <li><span class="d">2026.12.18</span><span class="t"><a href="https://distrokid.com/hyperfollow/bromant/christmas-feels-like-home" data-ga-artist="B. Romant" data-ga-track="Christmas Feels Like Home" data-ga-platform="hyperfollow" target="_blank" rel="noopener">Christmas Feels Like Home</a></span><span class="k">Single</span></li>
+            <li><span class="d">2026.12.11</span><span class="t"><a href="https://distrokid.com/hyperfollow/bromant/empty-line" data-ga-artist="B. Romant" data-ga-track="EMPTY LINE" data-ga-platform="hyperfollow" target="_blank" rel="noopener">EMPTY LINE</a></span><span class="k">Single</span></li>
+            <li><span class="d">2026.12.04</span><span class="t"><a href="https://distrokid.com/hyperfollow/bromant/one-small-box" data-ga-artist="B. Romant" data-ga-track="One Small Box" data-ga-platform="hyperfollow" target="_blank" rel="noopener">One Small Box</a></span><span class="k">Single</span></li>
+            <li><span class="d">2026.11.28</span><span class="t"><a href="https://distrokid.com/hyperfollow/bromant/poco-a-poco" data-ga-artist="B. Romant" data-ga-track="Poco a Poco" data-ga-platform="hyperfollow" target="_blank" rel="noopener">Poco a Poco</a></span><span class="k">Single</span></li>
+            <li><span class="d">2026.11.26</span><span class="t"><a href="https://distrokid.com/hyperfollow/bromant/mirage-hotel" data-ga-artist="B. Romant" data-ga-track="Mirage Hotel" data-ga-platform="hyperfollow" target="_blank" rel="noopener">Mirage Hotel</a></span><span class="k">Single</span></li>
+          </ul>
+        </div>
+        <div class="kit-block">
+          <h3 class="kit-label">Official artwork &amp; logo</h3>
+          <p class="kit-text">The portrait and cover art on this page are B. Romant’s official artwork and may be used with credit (© B. Romant). Download directly below, or email us for high-resolution files.</p>
+          <div class="kit-assets">
+            <a href="assets/br-hero.jpg" download="B-Romant-portrait.jpg" data-ga-artist="B. Romant" data-ga-track="press kit" data-ga-platform="asset">Official portrait <span>JPG ↗</span></a>
+            <a href="assets/delay-the-flight.jpg" download="B-Romant-Delay-The-Flight.jpg" data-ga-artist="B. Romant" data-ga-track="press kit" data-ga-platform="asset">Delay The Flight <span>JPG ↗</span></a>
+            <a href="assets/christmas-feels-like-home.jpg" download="B-Romant-Christmas-Feels-Like-Home.jpg" data-ga-artist="B. Romant" data-ga-track="press kit" data-ga-platform="asset">Christmas Feels Like Home <span>JPG ↗</span></a>
+            <a href="assets/empty-line.jpg" download="B-Romant-EMPTY-LINE.jpg" data-ga-artist="B. Romant" data-ga-track="press kit" data-ga-platform="asset">EMPTY LINE <span>JPG ↗</span></a>
+            <a href="assets/mirage-hotel.jpg" download="B-Romant-Mirage-Hotel.jpg" data-ga-artist="B. Romant" data-ga-track="press kit" data-ga-platform="asset">Mirage Hotel <span>JPG ↗</span></a>
+          </div>
+        </div>
+      </div>
+      <aside class="kit-side">
+        <ul class="contact-list">
+          <li><span>Artist</span><span>B. Romant</span></li>
+          <li><span>Genre</span><span>Soul · R&amp;B</span></li>
+          <li><span>Based</span><span>Independent</span></li>
+          <li><span>Active since</span><span>2026</span></li>
+          <li><span>Latest release</span><span>Christmas Feels Like Home · 12.18</span></li>
+          <li><span>Next release</span><span>Delay The Flight · 12.26.2026</span></li>
+          <li><span>All releases</span><span><a href="https://distrokid.com/hyperfollow/bromant/delay-the-flight" data-ga-artist="B. Romant" data-ga-track="profile" data-ga-platform="hyperfollow" target="_blank" rel="noopener">HyperFollow ↗</a></span></li>
+        </ul>
+        <div class="kit-contact">
+          <span class="kit-label">Press · Playlist · Sync · Interviews</span>
+          <a class="email" href="mailto:ddaa2244@gmail.com" data-ga-artist="B. Romant" data-ga-track="press kit" data-ga-platform="email">ddaa2244@gmail.com</a>
+          <a class="cta kit-cta" href="mailto:ddaa2244@gmail.com?subject=Press%20%2F%20Playlist%20enquiry%20%E2%80%94%20B.%20Romant&amp;body=Hi%20B.%20Romant%20team%2C%0A%0AI%27m%20reaching%20out%20about%20%0A%0A%E2%80%94%20%0A" data-ga-artist="B. Romant" data-ga-track="press kit" data-ga-platform="email">Email press enquiries <span aria-hidden="true">↗</span></a>
+        </div>
+        <nav class="kit-channels" aria-label="Official channels">
+        <a href="https://open.spotify.com/artist/7h8vnrOftAdJPu1GaB6SYl" data-ga-artist="B. Romant" data-ga-track="profile" data-ga-platform="spotify" target="_blank" rel="noopener">Spotify ↗</a>
+        <a href="https://www.youtube.com/@B.Romant" data-ga-artist="B. Romant" data-ga-track="profile" data-ga-platform="youtube" target="_blank" rel="noopener">YouTube ↗</a>
+        <a href="https://music.youtube.com/@B.Romant" data-ga-artist="B. Romant" data-ga-track="profile" data-ga-platform="youtube_music" target="_blank" rel="noopener">YouTube Music ↗</a>
+        <a href="https://www.instagram.com/b.romant.music/" data-ga-artist="B. Romant" data-ga-track="profile" data-ga-platform="instagram" target="_blank" rel="noopener">Instagram ↗</a>
+        <a href="https://www.tiktok.com/@b.romant" data-ga-artist="B. Romant" data-ga-track="profile" data-ga-platform="tiktok" target="_blank" rel="noopener">TikTok ↗</a>
+        <a href="https://distrokid.com/hyperfollow/bromant/delay-the-flight" data-ga-artist="B. Romant" data-ga-track="profile" data-ga-platform="hyperfollow" target="_blank" rel="noopener">HyperFollow ↗</a>
+        </nav>
+      </aside>
     </div>
   </section>
 </main>

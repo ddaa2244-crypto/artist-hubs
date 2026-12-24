@@ -689,7 +689,7 @@ footer a:hover{color:var(--orange); border-color:var(--orange);}
       if (p.length !== 3) continue;
       var target = new Date(+p[0], +p[1] - 1, +p[2]);
       var diff = target - now;
-      el.textContent = diff <= 0 ? '발매 확인 중' : 'D-' + Math.ceil(diff / 86400000);
+      el.textContent = diff <= 0 ? 'OUT NOW' : 'D-' + Math.ceil(diff / 86400000);
     }
   }
   tick();
